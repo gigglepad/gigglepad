@@ -32,4 +32,4 @@
 
 ---
 
-<sub>GigglePad is independent and is not affiliated with or endorsed by Giggle Academy. Our contracts were reviewed by AI, not by an audit firm. Anyone can launch a coin and most coins lose value, so never spend money you need.<br>GigglePad 是独立项目，与 Giggle Academy 没有隶属关系，也未获其认可。合约由 AI 审查，未经专业审计公司审计。大多数代币会贬值，请勿投入您需要用的钱。</sub>
+<sub>GigglePad is independent and is not affiliated with or endorsed by Giggle Academy. Our contracts have not been audited by a professional firm. Anyone can launch a coin and most coins lose value, so never spend money you need.<br>GigglePad 是独立项目，与 Giggle Academy 没有隶属关系，也未获其认可。合约尚未经过专业审计公司审计。大多数代币会贬值，请勿投入您需要用的钱。</sub>
