@@ -6,7 +6,7 @@
 
 **A coin launchpad on BNB Smart Chain where every launch gives to children's education.**
 
-[Website](https://gigglepad.fun) · [Donations](https://gigglepad.fun/donations) · [X: @gigglepadfun](https://x.com/gigglepadfun) · [Email](mailto:padgiggle@gmail.com)
+[Website](https://gigglepad.fun) · [Donations](https://gigglepad.fun/donations) · [Contracts](https://github.com/gigglepad/contracts) · [X: @gigglepadfun](https://x.com/gigglepadfun) · [Email](mailto:padgiggle@gmail.com)
 
 ## How it works
 
@@ -19,7 +19,8 @@
 
 - Donations go through one public contract to the wallet on [Giggle Academy's support page](https://giggleacademy.com/support-us). That address can never be changed.
 - Every GigglePad coin address ends in `91991e`. Read it again: giggle. Others can copy an ending, so also check that the coin opens on [gigglepad.fun](https://gigglepad.fun).
-- We only share contract addresses on [gigglepad.fun](https://gigglepad.fun) and [@gigglepadfun](https://x.com/gigglepadfun). We will never DM you one.
+- Our contracts are public: read the code, the tests and the addresses in [gigglepad/contracts](https://github.com/gigglepad/contracts).
+- We only share addresses on [gigglepad.fun](https://gigglepad.fun), [@gigglepadfun](https://x.com/gigglepadfun) and this GitHub account. We will never DM you one.
 
 ## 中文
 
@@ -29,6 +30,7 @@
 - 流动性永久锁定，创建者和我们都无法取出。
 - 每笔发射费的一半捐给 Giggle Academy，让孩子们免费学习。
 - 所有捐款都可以在 [gigglepad.fun/donations](https://gigglepad.fun/donations) 公开查看。
+- 我们的合约代码、测试和地址全部公开：[gigglepad/contracts](https://github.com/gigglepad/contracts)。
 
 ---
 
